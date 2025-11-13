@@ -1,0 +1,11 @@
+# gracenote-xmltv requirements
+# Python 3.8+
+
+# Async HTTP client with connection pooling
+aiohttp==3.9.1
+
+# Retry logic with exponential backoff
+tenacity==8.2.3
+
+# DST-aware timezone handling
+pytz==2024.1

@@ -1,0 +1,41 @@
+# Docker ignore patterns
+
+# Git
+.git
+.gitignore
+.github
+
+# Python
+__pycache__
+*.py[cod]
+*.egg-info
+dist
+build
+.Python
+venv
+ENV
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation
+*.md
+LICENSE
+
+# Config and outputs (don't include in image)
+config.json
+config.example.json
+xmltv_*.xml
+*.xml
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore

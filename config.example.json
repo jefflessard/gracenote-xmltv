@@ -1,0 +1,35 @@
+{
+  "_comment": "This is an example configuration file. DO NOT edit directly.",
+  "_comment2": "Run 'python main.py configure' to generate your config.json",
+
+  "api_key": "YOUR_GRACENOTE_API_KEY_HERE",
+  "country": "USA",
+  "postal_code": "27713",
+  "timezone": "America/New_York",
+
+  "lineups": [
+    {
+      "id": "USA-NC32461-DEFAULT",
+      "name": "Time Warner Cable - Cable"
+    }
+  ],
+
+  "stations": [
+    {
+      "id": "11331",
+      "call_sign": "WCBS",
+      "channel": "002",
+      "affiliate": "CBS",
+      "lineup_id": "USA-NC32461-DEFAULT",
+      "image": "h3/NowShowing/10098/s10098_h3_aa.png"
+    },
+    {
+      "id": "58646",
+      "call_sign": "WNET",
+      "channel": "013",
+      "affiliate": "PBS",
+      "lineup_id": "USA-NC32461-DEFAULT",
+      "image": "h3/NowShowing/10099/s10099_h3_aa.png"
+    }
+  ]
+}
